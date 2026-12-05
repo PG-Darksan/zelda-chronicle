@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ハイラル年代記 — ゼルダの伝説 公式時系列ストーリー解説（1986–2026・40周年対応）</title>
+  <meta
+    name="description"
+    content="『ゼルダの伝説』全シリーズのストーリーを任天堂公式ヒストリーの時系列順に徹底解説。創世神話『スカイウォードソード』から『時のオカリナ』の3分岐（敗北・子供時代・大人時代）、『知恵のかりもの』『ブレス オブ ザ ワイルド』『ティアーズ オブ ザ キングダム』『ゼルダ無双 封印戦記』まで網羅。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ハイラル年代記 — ゼルダの伝説 公式時系列ストーリー解説" />
+  <meta
+    property="og:description"
+    content="創世神話から3つの時間軸分岐、そして新時代軸まで。40周年を迎えた『ゼルダの伝説』全シリーズの物語を時系列順にわかりやすく解説するアーカイブサイト。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/zelda-chronicle/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/zelda-chronicle/assets/hero-hyrule.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#1E563B" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body id="top">
+  <!-- ======================================================================
+       Header & Navigation
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1E563B" />
+              <stop offset="100%" stop-color="#113322" />
+            </linearGradient>
+            <linearGradient id="hdr-gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F2D27A" />
+              <stop offset="100%" stop-color="#B9872A" />
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#hdr-bg)" stroke="#C89D45" stroke-width="2.5" />
+          <polygon points="32,12 42,30 22,30" fill="url(#hdr-gold)" />
+          <polygon points="21,32 31,50 11,50" fill="url(#hdr-gold)" />
+          <polygon points="43,32 53,50 33,50" fill="url(#hdr-gold)" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">ハイラル年代記</span>
+          <span class="brand-sub">HYRULE CHRONICLE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#timeline-map">時系列マップ</a>
+        <a href="#stories">年代順ストーリー</a>
+        <a href="#worldlines">3分岐とプレイ順</a>
+        <a href="#glossary">用語辞典</a>
+        <a href="#quiz">ゼルダ史クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visitor-counter-section" class="header-counter" id="header-counter-link" title="来客数カウンターを見る">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客数</span>
+          <span class="header-counter-val tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="テーマ切替（古文書ライト／黄昏ダーク）"
+          title="ライト／ダーク表示を切替"
+        >
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle-btn"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="container mobile-drawer-links" aria-label="モバイルナビゲーション">
+        <a href="#timeline-map">時系列マップ</a>
+        <a href="#stories">年代順ストーリー解説</a>
+        <a href="#worldlines">3分岐比較 ＆ プレイ順ガイド</a>
+        <a href="#glossary">重要用語・人物辞典</a>
+        <a href="#quiz">ハイラル年代記 検定クイズ</a>
+        <a href="#visitor-counter-section">来客数カウンター</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-frame">
+          <picture>
+            <source srcset="./assets/hero-hyrule.webp" type="image/webp" />
+            <img
+              src="./assets/hero-hyrule.jpg"
+              alt="光差し込む古代神殿の遺跡と緑豊かな王国・空島を望むイラスト"
+              class="hero-art"
+              width="1308"
+              height="730"
+              fetchpriority="high"
+            />
+          </picture>
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <span class="hero-kicker">THE LEGEND OF ZELDA CHRONICLE · 40TH ANNIVERSARY (1986–2026)</span>
+            <h1 class="hero-title" id="hero-heading">
+              ゼルダの伝説<br />公式時系列ストーリー解説
+            </h1>
+            <p class="hero-lead">
+              発売順とはまったく異なる壮大な「ハイラル史」を、創世神話『スカイウォードソード』から『時のオカリナ』の3分岐、さらに『知恵のかりもの』『ブレス オブ ザ ワイルド』『ティアーズ オブ ザ キングダム』『ゼルダ無双 封印戦記』まで一本の年代記として紐解きます。
+            </p>
+            <div class="hero-cta-row">
+              <a href="#timeline-map" class="btn btn-primary" id="hero-cta-map">時系列マップを見る</a>
+              <a href="#stories" class="btn btn-secondary" id="hero-cta-stories">創世神話から順に読む</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ledger-strip" aria-label="アーカイブ概要データ">
+          <div class="ledger-item">
+            <span class="ledger-label">収録タイトル（2026年最新）</span>
+            <span class="ledger-val tabular">正史 21作 ＋ 外伝 4作</span>
+            <span class="ledger-sub">『知恵かり』『封印戦記』『Switch 2 時オカ』対応</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-label">歴史の構造</span>
+            <span class="ledger-val tabular">3分岐 ＋ 独立新時代軸</span>
+            <span class="ledger-sub">2018年改訂 ＆ 2024年公式配置準拠</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-label">累計来客数</span>
+            <span class="ledger-val tabular" id="hero-visitor-count">---</span>
+            <span class="ledger-sub">本日 (JST)：<strong class="tabular" id="hero-today-count">---</strong> 名</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-label">シリーズ生誕</span>
+            <span class="ledger-val tabular">40周年（1986–2026）</span>
+            <span class="ledger-sub">2027年4月 実写映画公開予定</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: Interactive Official Timeline Map
+         ==================================================================== -->
+    <section class="section" id="timeline-map" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SECTION 01 · INTERACTIVE TIMELINE TREE</span>
+          <h2 class="section-title" id="map-heading">公式ヒストリー 全体時系列マップ</h2>
+          <p class="section-desc">
+            『時のオカリナ』を境に3つの世界線へ分岐し、さらに悠久の時を経た先で新時代軸が紡がれます。作品カードをクリックすると詳細なストーリー記録が開き、上部のボタンで「同一のリンクが登場する連続作」をハイライト表示できます。
+          </p>
+        </div>
+
+        <div class="lineage-toolbar" id="lineage-toolbar" role="group" aria-label="同一リンクの連続作ハイライト"></div>
+        <p class="lineage-caption" id="lineage-caption">
+          いずれかの連続作グループを選ぶと、同一人物のリンク（または連動する主人公）が活躍する作品をマップ上で強調表示します。
+        </p>
+
+        <div class="chronicle-map" id="chronicle-map-root"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 2: Chronological Story Guide
+         ==================================================================== -->
+    <section class="section section-alt" id="stories" aria-labelledby="stories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SECTION 02 · CHRONOLOGICAL STORY ARCHIVE</span>
+          <h2 class="section-title" id="stories-heading">シリーズ別・時系列順 ストーリー徹底解説</h2>
+          <p class="section-desc">
+            世界線ごとの絞り込みや「公式時系列順／発売日順」の切替に対応。未プレイの方でも安心してお読みいただけるよう、物語の核心・結末ネタバレは一括または個別で開閉できます。
+          </p>
+        </div>
+
+        <div class="controls-panel">
+          <div class="branch-tabs" id="branch-tabs" role="tablist" aria-label="時間軸フィルタ"></div>
+
+          <div class="controls-row">
+            <div class="search-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="story-search"
+                class="search-input"
+                placeholder="作品名・キャラで検索（例：ミドナ、封印戦争）"
+                aria-label="作品検索"
+              />
+            </div>
+
+            <div class="controls-right">
+              <div class="sort-segmented" role="group" aria-label="並び順切替">
+                <button type="button" class="sort-btn is-active" id="sort-chronological" data-sort="chronological">
+                  時系列順
+                </button>
+                <button type="button" class="sort-btn" id="sort-release" data-sort="release">
+                  発売日順 (1986→)
+                </button>
+              </div>
+
+              <label class="spoiler-toggle" for="spoiler-global-toggle">
+                <input type="checkbox" id="spoiler-global-toggle" />
+                <span>結末ネタバレを一括表示</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="active-branch-banner" id="active-branch-banner">
+          <p id="active-branch-desc"></p>
+          <span class="result-count tabular" id="story-result-count"></span>
+        </div>
+
+        <div class="story-list" id="story-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Mid-page PR Banner: HisatorNotebook
+         ==================================================================== -->
+    <aside class="sponsor-band" id="hisator-pr" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-brand-col">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook アプリアイコン"
+                width="72"
+                height="72"
+                class="sponsor-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <h3 class="sponsor-heading">マップもノートも動画も、1つに統合 — HisatorNotebook</h3>
+            <p class="sponsor-copy">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・フリーノート・PDF直接書き込み・Office / Markdown編集・広告非表示の集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆ 3大 AI CLI 連携を1つにまとめた Windows / Android 向けオールインワン・ワークスペース。ゼルダ史の複雑な分岐考察や攻略メモの整理、解説動画の集中視聴にも大活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体ミニマップ</li>
+              <li>広告なしの集中動画プレイヤー</li>
+              <li>2分割・4画面分割ワークスペース</li>
+              <li>PDF / Office / Markdown 直接編集</li>
+              <li>3大AI ＆ 3大 AI CLI 統合</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 3: Three Timelines Comparison & Play Order Guide
+         ==================================================================== -->
+    <section class="section section-alt" id="worldlines" aria-labelledby="worldlines-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SECTION 03 · TIMELINE ANATOMY & PLAY GUIDE</span>
+          <h2 class="section-title" id="worldlines-heading">なぜ3つに分岐したのか？世界線比較 ＆ おすすめプレイ順</h2>
+          <p class="section-desc">
+            『時のオカリナ』での分岐メカニズムと、『ブレス オブ ザ ワイルド』『ティアーズ オブ ザ キングダム』が独立した新時代軸に置かれている理由をわかりやすく整理しました。
+          </p>
+        </div>
+
+        <article class="visual-feature">
+          <div class="visual-feature-media">
+            <picture>
+              <source srcset="./assets/three-timelines.webp" type="image/webp" />
+              <img
+                src="./assets/three-timelines.jpg"
+                alt="深い森の聖域・黄昏の峡谷・果てしない大海原の3つの世界線を表す風景イラスト"
+                width="1294"
+                height="722"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="visual-feature-body">
+            <span class="section-kicker">THE FRACTURE OF TIME</span>
+            <h3>『時のオカリナ』がハイラル史を3つに引き裂いた理由</h3>
+            <p>
+              少年リンクがマスターソードを抜いたことで7年の歳月を飛び越え、魔王ガノンドロフと戦った『時のオカリナ』。この決戦ではまず「勇者が敗北した可能性（敗北ルート）」と「勇者が勝利した歴史」が枝分かれします。
+            </p>
+            <p>
+              さらに勝利後、ゼルダ姫が失われた7年を返すためリンクを子供時代へ送り戻したことで、①帰還したリンクが陰謀を事前に阻止した「子供時代ルート」と、②勇者が時空から姿を消したまま未来が進む「大人時代ルート」が同時に生まれ、計3本の平行史が成立しました。
+            </p>
+          </div>
+        </article>
+
+        <div class="comparison-grid">
+          <div class="compare-card branch-defeated">
+            <span class="branch-col-kicker">ROUTE A · HERO DEFEATED</span>
+            <h3>勇者が敗北した世界線</h3>
+            <p>
+              魔王ガノンが完全なトライフォースを奪い、七賢者の決死の「封印戦争」でかろうじて聖地へ押し込めた苛烈な世界。2D見下ろし型の名作群と初代2作が連なります。
+            </p>
+            <dl class="compare-dl">
+              <div><dt>代表作</dt><dd>神トラ／夢をみる島／知恵かり／初代</dd></div>
+              <div><dt>ガノンの姿</dt><dd>知性を失い復活を繰り返す魔獣・大魔王</dd></div>
+              <div><dt>物語の主題</dt><dd>封印と衰退、そして王家と知恵による再生</dd></div>
+            </dl>
+          </div>
+
+          <div class="compare-card branch-child">
+            <span class="branch-col-kicker">ROUTE B · CHILD ERA</span>
+            <h3>子供時代へ帰還した世界線</h3>
+            <p>
+              ガノンドロフの野望が未然に防がれ、砂漠の処刑場から「影の世界」へ追放された歴史。時の勇者の無念や影の一族との絆など、重厚で切ないドラマが際立ちます。
+            </p>
+            <dl class="compare-dl">
+              <div><dt>代表作</dt><dd>ムジュラの仮面／トワプリ／4つの剣+</dd></div>
+              <div><dt>ガノンの姿</dt><dd>処刑を免れ影の世界から帰還・後に転生</dd></div>
+              <div><dt>物語の主題</dt><dd>英雄の孤独、光と影の境界と継承</dd></div>
+            </dl>
+          </div>
+
+          <div class="compare-card branch-adult">
+            <span class="branch-col-kicker">ROUTE C · ADULT ERA</span>
+            <h3>勇者が去った大人時代</h3>
+            <p>
+              勇者不在のままガノンが復活し、神々が旧ハイラルを大洪水で海の底へ沈めた世界。古き因縁を海に葬り、新大陸で「新生ハイラル」を切り拓く希望の系譜です。
+            </p>
+            <dl class="compare-dl">
+              <div><dt>代表作</dt><dd>風のタクト／夢幻の砂時計／大地の汽笛</dd></div>
+              <div><dt>ガノンの姿</dt><dd>古き王国への執着を抱いたまま海底へ沈む</dd></div>
+              <div><dt>物語の主題</dt><dd>過去との決別、航海と新世代による建国</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <article class="visual-feature is-reversed">
+          <div class="visual-feature-body">
+            <span class="section-kicker">SEPARATE EPOCH · ERA OF THE WILDS</span>
+            <h3>『ブレワイ』『ティアキン』『封印戦記』が独立軸にある理由</h3>
+            <p>
+              任天堂公式ヒストリーでは『ブレス オブ ザ ワイルド』と『ティアーズ オブ ザ キングダム』は従来の3分岐のいずれにも直接線を繋がず、遥か悠久の時を経た「独立した時間軸」として配置されています。
+            </p>
+            <p>
+              各地の地名や遺物には3つすべての世界線の伝承が神話の残響のように混在しており、さらに『ティアキン』と2025年発売の『ゼルダ無双 封印戦記』ではゾナウ族による「太古のハイラル建国期と封印戦争」が描かれ、数万年を貫く壮大な円環物語が構築されました。
+            </p>
+          </div>
+          <div class="visual-feature-media">
+            <picture>
+              <source srcset="./assets/wilds-epoch.webp" type="image/webp" />
+              <img
+                src="./assets/wilds-epoch.jpg"
+                alt="雲海の上に浮かぶ古代の翡翠と石の空島遺跡から広大な大地を見下ろすイラスト"
+                width="1376"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+        </article>
+
+        <div class="section-header" style="margin-top: 44px; margin-bottom: 22px;">
+          <span class="section-kicker">RECOMMENDED PLAY PATHS</span>
+          <h3 class="section-title" style="font-size: 1.45rem;">目的別・おすすめプレイ順ガイド</h3>
+        </div>
+        <div class="playorder-grid" id="playorder-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Hyrule Lore & Relics Glossary
+         ==================================================================== -->
+    <section class="section" id="glossary" aria-labelledby="glossary-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SECTION 04 · HYRULE COMPENDIUM</span>
+          <h2 class="section-title" id="glossary-heading">ハイラル重要用語・登場人物辞典</h2>
+          <p class="section-desc">
+            シリーズを横断して登場する「トライフォース」「終焉の者の呪い」「マスターソード」「秘石」「ヌゥル」など、時系列の理解を深める重要キーワードをまとめました。
+          </p>
+        </div>
+
+        <div class="glossary-filters" id="glossary-filters" role="group" aria-label="用語カテゴリ絞込"></div>
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 5: Interactive Zelda Lore & Timeline Quiz
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header is-centered">
+          <span class="section-kicker">SECTION 05 · HYRULE HISTORIAN TRIAL</span>
+          <h2 class="section-title" id="quiz-heading">ハイラル年代記 検定クイズ</h2>
+          <p class="section-desc" style="margin-inline: auto;">
+            公式時系列の順番・3分岐の仕組み・最新作の配置まで、毎回ランダムに8問を出題します。全問回答すると正解数に応じたハイラル史の称号を授与します。
+          </p>
+        </div>
+
+        <div class="quiz-box" id="quiz-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Section 6: Visitor Counter & Footer (with HisatorNotebook PR Card)
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-panel-head">
+            <h2 class="counter-panel-title" id="counter-heading">来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-status-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中…</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-card">
+              <span class="counter-card-label">累計来客数</span>
+              <span class="counter-card-val tabular" id="footer-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">本日の来客 (JST)</span>
+              <span class="counter-card-val tabular" id="today-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">あなたの訪問回数</span>
+              <span class="counter-card-val tabular" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="counter-note">
+            同一ブラウザセッション内の再読み込みによる重複カウントを自動で防止し、日本標準時（JST）で日別来客数をリアルタイム集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook ロゴ"
+                width="52"
+                height="52"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・ノート・PDF直接書き込み・広告なしの集中動画プレイヤー・3大AI＆3大 AI CLI 連携を1つに統合した Windows / Android 向けワークスペースアプリ。考察整理や調べものを快適に。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="rights-note" id="rights-policy">
+        <strong>著作権・非公式ファンアーカイブについて：</strong>
+        本サイト「ハイラル年代記」は『ゼルダの伝説』シリーズの歴史・物語の整理と学習を目的とした非公式解説サイトです。『ゼルダの伝説』および関連する名称・商標は任天堂株式会社の登録商標または商標です。ゲーム本編の画像・スクリーンショット・音声・公式アートワークの無断転載は一切行わず、オリジナル解説文・独自制作イラスト・幾何学SVG紋章のみで構成しています。掲載内容は2026年12月時点の公開資料（任天堂公式ポータル、『ハイラル・ヒストリア』、『ハイラル百科』、40周年Direct発表等）に基づいています。
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 ハイラル年代記 — HYRULE CHRONICLE.</p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#timeline-map">時系列マップ</a>
+          <a href="#stories">年代順ストーリー</a>
+          <a href="#worldlines">3分岐比較</a>
+          <a href="#glossary">用語辞典</a>
+          <a href="#quiz">検定クイズ</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Chronicle Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" id="detail-modal-dialog">
+      <div class="modal-header">
+        <div id="modal-head-content"></div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="詳細モーダルを閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+      <div class="modal-nav-foot" id="modal-nav-foot"></div>
+    </div>
+  </div>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./counter.js?v=1"></script>
+  <script src="./app.js?v=1"></script>
+</body>
+</html>
