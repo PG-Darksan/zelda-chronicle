@@ -397,8 +397,8 @@
       if (state.activeBranch === "all") {
         descEl.textContent =
           state.sortMode === "chronological"
-            ? "公式ヒストリー順（創世神話 → 3つの世界線分岐 → 新時代軸 → 外伝・実写映画）で全作品を一覧表示しています。"
-            : "発売年順（1986年『初代』→ 2027年『実写映画』）で並べています。時系列順との違いを見比べてみてください。";
+            ? "公式ヒストリー順（創世神話 → 3つの世界線分岐 → 新時代軸 → 外伝・実写映画）で全作品を一覧表示"
+            : "発売年順（1986年『初代』→ 2027年『実写映画』）で並べる。時系列順との違いを見比べられる";
       } else {
         const b = BRANCH_MAP[state.activeBranch];
         descEl.textContent = b ? b.summary : "";
