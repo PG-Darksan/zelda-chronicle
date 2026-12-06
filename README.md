@@ -2,7 +2,7 @@
 
 『ゼルダの伝説』全シリーズのストーリーを任天堂公式ヒストリーの時系列順に並べて解説する静的Webアーカイブです（2026年12月・40周年対応）。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/zelda-chronicle/
+- **公開URL（GitHub Pages）**: https://zelda-chronicle.hisator-notebook.com/
 
 ## 主な収録内容・機能
 
